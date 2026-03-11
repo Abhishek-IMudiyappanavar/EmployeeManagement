@@ -1,0 +1,4 @@
+HttpMessageNotReadableException: JSON parse error: Cannot construct instance of `com.cfs.EmployeeMgmt.entity.Department`
+(although at least one Creator exists): no String-argument constructor/factory method to deserialize from String value ('HR')]
+
+-> Department name was not expected in JSON, department was accessed and assigned through the url.
